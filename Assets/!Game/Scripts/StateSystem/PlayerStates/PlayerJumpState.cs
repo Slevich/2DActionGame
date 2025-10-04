@@ -18,7 +18,7 @@ public class PlayerJumpState : StateBehaviour
     #region Methods
     private void Awake()
     {
-        AddTransition(States.Fall, () => Data.IsGrounded 
+        AddTransition(States.Fall, () => !Data.IsGrounded 
                                                         && _rigidbody2D.linearVelocityY <= 0f, priority: 1);
         
         AddTransition(States.Death, () => Data.IsDead, priority: 10);

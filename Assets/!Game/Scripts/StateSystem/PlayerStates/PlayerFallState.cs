@@ -25,7 +25,7 @@ public class PlayerFallState : StateBehaviour
     {
         base.OnEnter();
     }
-
+    
     public override void OnExit()
     {
         base.OnExit();
